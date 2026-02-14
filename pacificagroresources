@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+        <p>
+          High-quality sun-dried and kiln-dried copra sourced from trusted
+          Pacific Island aggregators with consistent moisture and oil content.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Coconut Oil</h3>
+        <p>
+          Crude and refined coconut oil supplied to industrial processors
+          for food, oleochemical, and specialty applications.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Lauric & Agro Commodities</h3>
+        <p>
+          A scalable trading platform capable of expanding into additional
+          lauric oils and agro commodities as demand evolves.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <h2>How We Operate</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Contract Discipline</h3>
+      <p>All trades are executed under clearly defined contracts supported by LC-backed settlements.</p>
+    </div>
+    <div class="card">
+      <h3>Supply Chain Control</h3>
+      <p>Direct engagement at origin ensures traceability, quality control, and shipment reliability.</p>
+    </div>
+    <div class="card">
+      <h3>Risk & Compliance</h3>
+      <p>We maintain strict counterparty, logistics, and documentation standards aligned with global trade norms.</p>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="container">
+    <h2>Built for Global Counterparties</h2>
+    <p>
+      Our operating philosophy, governance structure, and trade execution
+      standards are designed to meet the expectations of multinational
+      processors, global trading houses, and international banks.
+    </p>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Engage With Us</h2>
+    <p>For sourcing, trading, or partnership discussions, connect with our commercial team.</p>
+    <a href="mailto:trade@pacificagroresources.com">Contact Trade Desk</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p><strong>Pacific Agro Resources Private Limited</strong></p>
+    <p>International Agro Commodities Trading</p>
+    <p>Email: info@pacificagroresources.com</p>
+  </div>
+</footer>
+
+</body>
+</html>
